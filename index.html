@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Петербургская Металлобаза — металлопрокат в Санкт-Петербурге</title>
+<link rel="preload" as="image" href="assets/hero.webp">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="forms.css">
+</head>
+<body id="top" class="metal">
+<header class="mast">
+<div class="wrap bar">
+<a class="brand" href="#top" aria-label="Петербургская Металлобаза">
+<svg viewBox="0 0 50 42" aria-hidden="true">
+<path fill="var(--accent)" d="M0 40V10L9 1H46V40H36V11H11V40Z"/>
+<path fill="currentColor" d="M15 40V15H21L25 23L29 15H33V40H28V27L25 33L20 27V40Z"/>
+</svg>
+<span>Петербургская<br>Металлобаза</span>
+</a>
+<button class="cat-btn" aria-expanded="false" aria-controls="mega">Каталог<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="m6 9 6 6 6-6"/>
+</svg>
+</button>
+<nav>
+<nav>
+<a href="#services">Услуги</a>
+<a href="#delivery">Доставка</a>
+<a href="#payment">Оплата</a>
+<a href="#contacts">Контакты</a>
+</nav>
+</nav>
+<span class="email">
+<a href="mailto:info@pmb.example">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/>
+<rect x="2" y="4" width="20" height="16" rx="2"/>
+</svg>info@pmb.example</a>
+<button aria-label="Скопировать почту" class="copy">
+<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
+<path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+</svg>
+</button>
+</span>
+<div class="desk-contact">
+<a class="phone" href="tel:+78120001996">+7 (812) 000-19-96</a>
+<button class="call" onclick="openForm('callback')">
+<span>Заказать </span>обратный звонок</button>
+</div>
+<button class="cart" onclick="openCart()" aria-label="Корзина">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="8" cy="21" r="1"/>
+<circle cx="19" cy="21" r="1"/>
+<path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>
+</svg>
+<span data-count>0</span>
+</button>
+<button class="theme" aria-label="Выбрать палитру" title="Выбрать палитру" onclick="document.querySelector('#themes').showModal()">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"/>
+<circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/>
+<circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/>
+<circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/>
+<circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/>
+</svg>
+</button>
+<button class="btn request" onclick="openForm('request')">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551"/>
+</svg> Оставить заявку</button>
+<button class="mob-menu" aria-label="Меню и каталог" aria-controls="mega" aria-expanded="false">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 5h16"/>
+<path d="M4 12h16"/>
+<path d="M4 19h16"/>
+</svg>
+</button>
+</div>
+<div id="mega" hidden>
+<div class="wrap">
+<div class="row">
+<h3>Каталог металлопроката</h3>
+<button class="close" aria-label="Закрыть меню">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 6 6 18"/>
+<path d="m6 6 12 12"/>
+</svg>
+</button>
+</div>
+<div id="categories">
+</div>
+<div class="mobnav">
+<a href="#services">Услуги</a>
+<a href="#delivery">Доставка</a>
+<a href="#payment">Оплата</a>
+<a href="#contacts">Контакты</a>
+<button class="btn request" onclick="openForm('request')">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551"/>
+</svg> Оставить заявку</button>
+<button class="call" onclick="openForm('callback')">
+<span>Заказать </span>обратный звонок</button>
+</div>
+</div>
+</div>
+</header>
+<main>
+<svg class="knockout" aria-hidden="true" width="0" height="0">
+<filter id="steel" color-interpolation-filters="sRGB">
+<feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -6 -6 -6 17.65 0"/>
+</filter>
+</svg>
+<section class="mill wrap">
+<div class="saw">
+</div>
+<div class="title-cut">
+<h1>
+<span>Петербургская</span>
+<br>Металлобаза</h1>
+<p>Работаем с 1996 года</p>
+</div>
+<div class="actions">
+<a class="btn" href="#catalog">Смотреть каталог</a>
+<button class="btn phone-btn" onclick="openForm('callback')">Заказать обратный звонок</button>
+</div>
+<div class="advantages">
+<div>
+<strong>Три металлобазы в Санкт-Петербурге</strong>
+<p>Отгрузка в день обращения</p>
+<svg aria-hidden="true" width="66" height="66" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0"/>
+<circle cx="12" cy="8" r="2"/>
+<path d="M8.714 14h-3.71a1 1 0 0 0-.948.683l-2.004 6A1 1 0 0 0 3 22h18a1 1 0 0 0 .948-1.316l-2-6a1 1 0 0 0-.949-.684h-3.712"/>
+</svg>
+</div>
+<div>
+<strong>Собственный грузопарк</strong>
+<p>Доставка по всей России</p>
+<svg aria-hidden="true" width="66" height="66" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/>
+<path d="M15 18H9"/>
+<path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/>
+<circle cx="17" cy="18" r="2"/>
+<circle cx="7" cy="18" r="2"/>
+</svg>
+</div>
+<div>
+<strong>Резка в размер на площадке</strong>
+<p>По вашей спецификации</p>
+<svg aria-hidden="true" width="66" height="66" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/>
+<path d="m14.5 12.5 2-2"/>
+<path d="m11.5 9.5 2-2"/>
+<path d="m8.5 6.5 2-2"/>
+<path d="m17.5 15.5 2-2"/>
+</svg>
+</div>
+<div>
+<strong>Сертификаты на всю продукцию</strong>
+<p>Отсрочка платежа для постоянных клиентов</p>
+<svg aria-hidden="true" width="66" height="66" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6"/>
+<path d="M14 2v5a1 1 0 0 0 1 1h5"/>
+<path d="m14 20 2 2 4-4"/>
+</svg>
+</div>
+</div>
+</section>
+<section id="catalog" class="pale pad">
+<div class="wrap">
+<div class="heading">
+<h2>
+<span>Каталог</span> металлопроката</h2>
+<button class="search-toggle" aria-expanded="false" aria-label="Поиск по каталогу">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="m21 21-4.34-4.34"/>
+<circle cx="11" cy="11" r="8"/>
+</svg>
+</button>
+<label class="search">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="m21 21-4.34-4.34"/>
+<circle cx="11" cy="11" r="8"/>
+</svg>
+<input type="search" placeholder="Поиск по каталогу" aria-label="Поиск по каталогу">
+</label>
+</div>
+<div id="filters">
+</div>
+<div class="grid" id="items">
+</div>
+<p class="note">Цены за тонну ориентировочные. Итог зависит от объёма, обработки и доставки.</p>
+</div>
+</section>
+<section id="services" class="wrap pad">
+<div class="heading">
+<h2>Услуги металлобазы</h2>
+</div>
+<div class="services">
+<button data-service="Ленточнопильная резка">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="6" cy="6" r="3"/>
+<path d="M8.12 8.12 12 12"/>
+<path d="M20 4 8.12 15.88"/>
+<circle cx="6" cy="18" r="3"/>
+<path d="M14.8 14.8 20 20"/>
+</svg>Ленточнопильная резка</button>
+<button data-service="Лазерная резка">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 7V5a2 2 0 0 1 2-2h2"/>
+<path d="M17 3h2a2 2 0 0 1 2 2v2"/>
+<path d="M21 17v2a2 2 0 0 1-2 2h-2"/>
+<path d="M7 21H5a2 2 0 0 1-2-2v-2"/>
+<path d="M7 12h10"/>
+</svg>Лазерная резка</button>
+<button data-service="Плазменная резка">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/>
+</svg>Плазменная резка</button>
+<button data-service="Газовая резка">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/>
+</svg>Газовая резка</button>
+<button data-service="Рубка на гильотине">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/>
+<path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/>
+<path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/>
+</svg>Рубка на гильотине</button>
+<button data-service="Гибка металла">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 22v-6"/>
+<path d="M12 8V2"/>
+<path d="M4 12H2"/>
+<path d="M10 12H8"/>
+<path d="M16 12h-2"/>
+<path d="M22 12h-2"/>
+<path d="m15 19-3-3-3 3"/>
+<path d="m15 5-3 3-3-3"/>
+</svg>Гибка металла</button>
+<button data-service="Сверловка">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 18a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H5a3 3 0 0 1-3-3 1 1 0 0 1 1-1z"/>
+<path d="M13 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1l-.81 3.242a1 1 0 0 1-.97.758H8"/>
+<path d="M14 4h3a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-3"/>
+<path d="M18 6h4"/>
+<path d="m5 10-2 8"/>
+<path d="m7 18 2-8"/>
+</svg>Сверловка</button>
+<button data-service="Токарная обработка">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/>
+<circle cx="12" cy="12" r="3"/>
+</svg>Токарная обработка</button>
+<button data-service="Горячее цинкование">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>
+<path d="m9 12 2 2 4-4"/>
+</svg>Горячее цинкование</button>
+<button data-service="Металлоконструкции">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 16h.01"/>
+<path d="M16 16h.01"/>
+<path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"/>
+<path d="M8 16h.01"/>
+</svg>Металлоконструкции</button>
+<button data-service="Доставка">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/>
+<path d="M15 18H9"/>
+<path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/>
+<circle cx="17" cy="18" r="2"/>
+<circle cx="7" cy="18" r="2"/>
+</svg>Доставка</button>
+</div>
+<div class="attach">
+<div>
+<h3>Есть спецификация или чертёж?</h3>
+<p>Прикрепите файлы к заявке, чтобы получить расчёт.</p>
+</div>
+<button class="btn request" onclick="openForm('request')">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551"/>
+</svg> Оставить заявку</button>
+</div>
+</section>
+<section id="delivery" class="navy">
+<div class="wrap split">
+<div>
+<h2>Поставки<br>по всей России</h2>
+<p>Отгружаем металл с трёх баз Санкт-Петербурга. Подберём машину под длину проката и вес заказа. Для расчёта сообщите адрес и дату поставки.</p>
+<button class="btn" onclick="openForm('request','Расчёт доставки')">Рассчитать доставку</button>
+</div>
+<img src="assets/map.svg" alt="Маршруты поставок по России из Санкт-Петербурга">
+</div>
+</section>
+<section id="payment" class="wrap pad">
+<h2>Условия оплаты</h2>
+<div class="pay">
+<div>
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<rect width="20" height="12" x="2" y="6" rx="2"/>
+<circle cx="12" cy="12" r="2"/>
+<path d="M6 12h.01M18 12h.01"/>
+</svg>Наличный расчёт</div>
+<div>
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 18v-7"/>
+<path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/>
+<path d="M14 18v-7"/>
+<path d="M18 18v-7"/>
+<path d="M3 22h18"/>
+<path d="M6 18v-7"/>
+</svg>Безналичный расчёт</div>
+<div>
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M13 16H8"/>
+<path d="M14 8H8"/>
+<path d="M16 12H8"/>
+<path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z"/>
+</svg>Работа с НДС</div>
+<div>
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M16 14v2.2l1.6 1"/>
+<path d="M16 2v4"/>
+<path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/>
+<path d="M3 10h5"/>
+<path d="M8 2v4"/>
+<circle cx="16" cy="16" r="6"/>
+</svg>Отсрочка платежа для постоянных клиентов</div>
+</div>
+</section>
+</main>
+<footer class="pale" id="contacts">
+<div class="wrap">
+<div class="details">
+<div>
+<a class="brand" href="#top" aria-label="Петербургская Металлобаза">
+<svg viewBox="0 0 50 42" aria-hidden="true">
+<path fill="var(--accent)" d="M0 40V10L9 1H46V40H36V11H11V40Z"/>
+<path fill="currentColor" d="M15 40V15H21L25 23L29 15H33V40H28V27L25 33L20 27V40Z"/>
+</svg>
+<span>Петербургская<br>Металлобаза</span>
+</a>
+<div>
+<a class="phone" href="tel:+78120001996">+7 (812) 000-19-96</a>
+</div>
+<span class="email">
+<a href="mailto:info@pmb.example">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/>
+<rect x="2" y="4" width="20" height="16" rx="2"/>
+</svg>info@pmb.example</a>
+<button aria-label="Скопировать почту" class="copy">
+<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
+<path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+</svg>
+</button>
+</span>
+</div>
+<div>
+<h4>Офис продаж</h4>
+<p>Санкт-Петербург,<br>ул. Примерная, д. 12</p>Ежедневно с 8:00 до 20:00</div>
+<div>
+<h4>Адреса металлобаз</h4>Складская ул., д. 1<br>Производственный пр., д. 2<br>Промышленный проезд, д. 3</div>
+<div>
+<h4>Реквизиты</h4>ООО «Петербургская Металлобаза»<br>ИНН 0000000000<br>ОГРН 0000000000000</div>
+</div>
+<div class="footline">
+<span>© Петербургская Металлобаза</span>
+<button onclick="document.querySelector('#themes').showModal()">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"/>
+<circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/>
+<circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/>
+<circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/>
+<circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/>
+</svg> Выбрать палитру</button>
+</div>
+</div>
+</footer>
+<dialog id="themes">
+<div class="row">
+<h3>Цветовая палитра</h3>
+<button aria-label="Закрыть" onclick="this.closest('dialog').close()">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 6 6 18"/>
+<path d="m6 6 12 12"/>
+</svg>
+</button>
+</div>
+<button data-themeid="0">
+<i>
+</i>Северная сталь — яркая</button>
+<button data-themeid="1">
+<i>
+</i>Нефрит</button>
+<button data-themeid="2">
+<i>
+</i>Сталь и огонь</button>
+</dialog>
+<div role="status" id="toast" hidden>
+</div>
+<script src="forms.js">
+</script>
+<script src="main.js">
+</script>
+</body>
+</html>
